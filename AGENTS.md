@@ -1,0 +1,12 @@
+# Project HAWKEYE
+
+Read this file and [the mobile mesh status](docs/MOBILE_MESH_STATUS.md) before inspecting source. Update the status after meaningful implementation or debugging. Keep the source map, architecture, roadmap and testing notes current.
+
+- HAWKEYE develops offline-first tourist communication. The Android app uses Java, native BLE, SQLite and the Gradle Wrapper. Preserve the existing ESP32, FastAPI and infrastructure messaging paths. The Nearby Messages path runs offline.
+- Keep transport, protocol, routing, persistence and UI separate. Use the shared versioned binary protocol and centralize wireless limits. Treat all received data as untrusted. Bound retry traffic, queue size and reassembly memory. Keep message content and credentials out of logs.
+- Work within the authorized milestone. v0.7 covers user-controlled foreground-service mesh, verified-contact encryption, durable forwarding and peer-addressed SOS. Require consent before attaching coordinates. Require verified keys for endpoint traffic and reject plaintext fallback. Keep secrets, payloads and coordinates out of diagnostics. Infrastructure, AI and blockchain require separate authorization.
+- Keep developer diagnostics passive and bounded. Report measured, configured and unavailable values explicitly. Exclude identifiers from exported reports, and keep radio scheduling independent of diagnostics.
+- Preserve existing changes and user data. Prefer targeted patches. Check Git state before changes. Do not push, delete user data, discard changes or publish generated artifacts without authorization.
+- Use `scripts/setup.sh` and `scripts/build.sh`. Keep Gradle caches, temporary files and generated output in the workspace. Reuse the host SDK and JDK. If Python work is authorized, use a project-local `.venv/` and declared dependencies. Keep machine-specific paths and secrets out of Git.
+- Prefer normal execution where configurable. Use focused searches and exclude generated output, dependencies and caches. Read relevant files once, reuse existing code, and request focused logs. Use at most two agents for independent work and agree on interfaces and file ownership first. Keep handoffs brief.
+- Run focused tests, diagnose failures before rerunning, and finish with one integrated verification suite. Record actual commands, outcomes and APK path. Keep physical validation pending until the project owner tests it. Start a fresh task for the next major milestone.

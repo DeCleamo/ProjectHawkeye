@@ -286,6 +286,9 @@ public class MainActivity extends Activity {
             Intent intent = new Intent(MainActivity.this, MessagesActivity.class);
             startActivity(intent);
         });
+        findViewById(R.id.nearbyButton).setOnClickListener(v ->
+                startActivity(new Intent(this, NearbyActivity.class)
+                        .putExtra(NearbyActivity.EXTRA_SUGGESTED_NAME, HAWKEYE_ID)));
         // ========================================================
         // INITIAL UI STATE
         // ========================================================

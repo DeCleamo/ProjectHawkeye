@@ -1,0 +1,26 @@
+<resources>
+    <string name="nearby_start_mesh">Start mesh</string>
+    <string name="nearby_stop_mesh">Stop mesh</string>
+    <string name="nearby_mesh_off">Mesh is off. Queued messages stay stored.</string>
+    <string name="nearby_connecting_service">Opening local mesh storage…</string>
+    <string name="nearby_start_error">Android couldn’t start mesh mode. Try again while this screen is open.</string>
+    <string name="nearby_balanced">Power · Balanced</string>
+    <string name="nearby_saver">Power · Saver</string>
+    <string name="nearby_fingerprints">Security fingerprints</string>
+    <string name="nearby_no_key">Peer key unavailable</string>
+    <string name="nearby_verified_key">Contact verified</string>
+    <string name="nearby_unverified_key">Contact unverified</string>
+    <string name="nearby_changed_key">Contact key changed</string>
+    <string name="nearby_own_fingerprint">Your fingerprint\n%1$s</string>
+    <string name="nearby_peer_fingerprint">Saved peer fingerprint\n%1$s</string>
+    <string name="nearby_fingerprint_replacement">Quarantined replacement\n%1$s</string>
+    <string name="nearby_fingerprint_no_contact">Start mesh mode and connect to a v0.7 peer to receive its public key.</string>
+    <string name="nearby_reset_trust">Reset trust</string>
+    <string name="nearby_reset_trust_message">Reset this contact’s trust? You will need to verify its fingerprint again. Messages already sealed to an old key stay sealed to that key.</string>
+    <string name="nearby_compare">Compare fingerprint</string>
+    <string name="nearby_compare_instruction">Enter the 64-character fingerprint shown on the other phone or received through a trusted independent channel.</string>
+    <string name="nearby_fingerprint_hint">Peer fingerprint</string>
+    <string name="nearby_verify">Verify</string>
+    <string name="nearby_fingerprint_mismatch">That fingerprint could not be verified.</string>
+    <string name="nearby_legacy_delivery">Delivered · legacy receipt</string>
+</resources>

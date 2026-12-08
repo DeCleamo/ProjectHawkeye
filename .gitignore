@@ -13,3 +13,72 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Project-local environments and generated output
+/.venv/
+/.gradle-home/
+/.tmp/
+/.worktrees/
+/logs/
+/artifacts/
+**/build/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.apk
+*.aab
+
+# Machine-specific IDE state
+**/.idea/workspace.xml
+**/.idea/deploymentTargetSelector.xml
+**/.idea/deviceManager.xml
+**/.idea/caches/
+**/.idea/libraries/
+
+# Local configuration, databases and signing material
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.keystore
+*.jks
+*.p12
+*.key
+keystore.properties
+credentials.json
+# Local development environments
+.venv/
+venv/
+.gradle/
+.gradle-home/
+.tmp/
+.worktrees/
+__pycache__/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Generated files
+**/build/
+*.apk
+*.aab
+*.pyc
+logs/
+artifacts/
+
+# Local configuration and sensitive data
+.env
+.env.*
+*.jks
+*.keystore
+*.db
+*.sqlite
+*.sqlite3

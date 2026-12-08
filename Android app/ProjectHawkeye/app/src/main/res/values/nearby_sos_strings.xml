@@ -1,0 +1,31 @@
+<resources>
+    <string name="nearby_sos_title">Offline SOS</string>
+    <string name="nearby_sos_notice">Experimental encrypted alert for a verified HAWKEYE peer. Emergency services receive no automatic notification.</string>
+    <string name="nearby_sos_responder">Responder · %1$s</string>
+    <string name="nearby_sos_choose_peer">Select a known responder in Nearby Messages to send an SOS.</string>
+    <string name="nearby_sos_verify_peer">Verify the selected responder’s fingerprint before sending SOS.</string>
+    <string name="nearby_sos_prepare">Prepare SOS</string>
+    <string name="nearby_sos_confirm_title">Send SOS to %1$s?</string>
+    <string name="nearby_sos_confirm_body">You can try to attach a recent GPS fix. The alert will queue without coordinates if GPS is unavailable.</string>
+    <string name="nearby_sos_with_gps">Try GPS and send</string>
+    <string name="nearby_sos_without_gps">Send without GPS</string>
+    <string name="nearby_sos_locating">Looking for a recent GPS fix…</string>
+    <string name="nearby_sos_queued">SOS queued locally with GPS.</string>
+    <string name="nearby_sos_queued_no_fix">SOS queued locally without GPS coordinates.</string>
+    <string name="nearby_sos_queue_failed">The SOS could not be queued. The outbox may be full.</string>
+    <string name="nearby_sos_events">SOS history</string>
+    <string name="nearby_sos_empty">No SOS events yet</string>
+    <string name="nearby_sos_outgoing">To %1$s · %2$s · %3$s</string>
+    <string name="nearby_sos_incoming">From %1$s · Received here · %2$s</string>
+    <string name="nearby_sos_no_fix">No GPS coordinates attached</string>
+    <string name="nearby_sos_fix">%1$s · Fix time %2$s</string>
+    <string name="nearby_sos_accuracy"> · accuracy %1$d m</string>
+    <string name="nearby_sos_stale"> · fix older than 2 minutes or device clocks differ</string>
+    <string name="nearby_sos_queued_state">Queued locally</string>
+    <string name="nearby_sos_sending_state">Sending</string>
+    <string name="nearby_sos_sent_state">Sent · waiting for responder</string>
+    <string name="nearby_sos_forwarded_state">Forwarded to relay</string>
+    <string name="nearby_sos_delivered_state">Acknowledged by responder device</string>
+    <string name="nearby_sos_failed_state">Retry limit reached</string>
+    <string name="nearby_sos_expired_state">Expired</string>
+</resources>

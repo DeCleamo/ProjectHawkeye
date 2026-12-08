@@ -6,6 +6,9 @@
    See https://developer.android.com/about/versions/12/backup-restore
 -->
 <full-backup-content>
+    <exclude domain="sharedpref" path="hawkeye_nearby.xml" />
+    <exclude domain="database" path="hawkeye_nearby.db" />
+    <exclude domain="database" path="hawkeye_relay.db" />
     <!--
    <include domain="sharedpref" path="."/>
    <exclude domain="sharedpref" path="device.xml"/>

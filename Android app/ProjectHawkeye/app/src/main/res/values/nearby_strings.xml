@@ -1,0 +1,22 @@
+<resources>
+    <string name="nearby_title">Nearby Messages</string>
+    <string name="nearby_edit_name">Edit name</string>
+    <string name="nearby_identity">%1$s · ID %2$s</string>
+    <string name="nearby_name_prompt">Display name · up to %1$d UTF-8 bytes</string>
+    <string name="nearby_name_invalid">Enter a name of 1–%1$d UTF-8 bytes.</string>
+    <string name="nearby_name_save_failed">Could not save the display name.</string>
+    <string name="nearby_identity_error">Could not load the local Nearby Messages identity.</string>
+    <string name="nearby_save">Save</string>
+    <string name="nearby_permissions">Allow Bluetooth discovery</string>
+    <string name="nearby_peer_connected">%1$s · %2$s · Connected</string>
+    <string name="nearby_peer_offline">%1$s · %2$s · Offline</string>
+    <string name="nearby_no_peers">No known nearby users</string>
+    <string name="nearby_no_messages">No messages in this conversation</string>
+    <string name="nearby_message_hint">Write a message</string>
+    <string name="nearby_message_bytes">%1$d / %2$d UTF-8 bytes</string>
+    <string name="nearby_invalid_unicode">Invalid Unicode text</string>
+    <string name="nearby_send">Send</string>
+    <string name="nearby_queue_failed">Could not queue the message. The outbox may be full.</string>
+    <string name="nearby_sent_row">You · %1$s · %2$s\n%3$s</string>
+    <string name="nearby_received_row">%1$s · %2$s\n%3$s</string>
+</resources>

@@ -5,15 +5,17 @@
 -->
 <data-extraction-rules>
     <cloud-backup>
+        <exclude domain="sharedpref" path="hawkeye_nearby.xml" />
+        <exclude domain="database" path="hawkeye_nearby.db" />
+        <exclude domain="database" path="hawkeye_relay.db" />
         <!-- TODO: Use <include> and <exclude> to control what is backed up.
         <include .../>
         <exclude .../>
         -->
     </cloud-backup>
-    <!--
     <device-transfer>
-        <include .../>
-        <exclude .../>
+        <exclude domain="sharedpref" path="hawkeye_nearby.xml" />
+        <exclude domain="database" path="hawkeye_nearby.db" />
+        <exclude domain="database" path="hawkeye_relay.db" />
     </device-transfer>
-    -->
 </data-extraction-rules>

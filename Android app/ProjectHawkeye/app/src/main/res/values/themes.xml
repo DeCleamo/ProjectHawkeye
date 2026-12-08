@@ -6,4 +6,8 @@
     </style>
 
     <style name="Theme.ProjectHawkeye" parent="Base.Theme.ProjectHawkeye" />
+    <style name="Theme.ProjectHawkeye.Nearby" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#0B0F14</item>
+        <item name="colorPrimary">#ADC8F2</item>
+    </style>
 </resources>
